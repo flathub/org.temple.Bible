@@ -7,7 +7,7 @@
   "add-extensions": {
     "org.temple.Bible.Plugin": {
       "directory": "lib/bible/plugins",
-      "version": "1",
+      "version": "2",
       "subdirectories": true,
       "no-autodownload": true,
       "autodelete": true
@@ -144,8 +144,8 @@
           "sources" : [
               {
                   "type" : "git",
-                  "tag": "v0.1.20",
-                  "commit" : "d6c00be4041ea6b64d85863ee0d3f2e98a08d933",
+                  "tag": "v0.2.0",
+                  "commit" : "f8fc95a5330553f273a16f952c30d352ef62fa38",
                   "url" : "https://gitlab.com/teofanesp12/Bible.git"
               }
           ]
