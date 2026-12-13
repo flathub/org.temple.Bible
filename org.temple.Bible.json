@@ -144,8 +144,8 @@
           "sources" : [
               {
                   "type" : "git",
-                  "tag": "v0.2.0",
-                  "commit" : "f8fc95a5330553f273a16f952c30d352ef62fa38",
+                  "tag": "v0.2.1",
+                  "commit" : "805213f52b37d78740311bb6ec47f846e2fa15b3",
                   "url" : "https://gitlab.com/teofanesp12/Bible.git"
               }
           ]
