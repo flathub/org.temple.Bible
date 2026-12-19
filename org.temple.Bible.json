@@ -59,8 +59,8 @@
         "sources": [
           {
             "type": "git",
-            "tag": "0.1.4",
-            "commit":"5c715bc3bd3e138cf36e929e69bcf1b50ea03720",
+            "tag": "0.1.5",
+            "commit":"55413b1268d81247e30d6fed6a6b2a046f937aad",
             "url": "https://gitlab.gnome.org/teofanesp12/libgorm.git"
           }
         ]
@@ -144,8 +144,8 @@
           "sources" : [
               {
                   "type" : "git",
-                  "tag": "v0.2.1",
-                  "commit" : "805213f52b37d78740311bb6ec47f846e2fa15b3",
+                  "tag": "v0.2.2",
+                  "commit" : "818f3ca389cb2c9dbe9e6066d7ca7cf656fa5e16",
                   "url" : "https://gitlab.com/teofanesp12/Bible.git"
               }
           ]
