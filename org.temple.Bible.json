@@ -159,7 +159,7 @@
       },
       {
         "name" : "evolution-data-server",
-        "cleanup": [ "/share/GConf", "/libexec", "/lib/evolution-data-server" ],
+        "cleanup": [ "/share/GConf" ],
         "buildsystem" : "cmake-ninja",
         "config-opts" : [
             "-DENABLE_CAMEL=OFF",
